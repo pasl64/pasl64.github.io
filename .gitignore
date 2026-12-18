@@ -21,7 +21,7 @@ env/
 # Ignorar un archivo específico
 data/contenido_web.xlsx
 iniciar_linux_mac.sh
-iniciar_windows.bat"
+iniciar_windows.bat
 
 # Ignorar toda una carpeta
 data/
@@ -30,3 +30,4 @@ templates/
 # Ignorar todos los archivos Excel
 *.xlsx
 *.py
+.ipynb
