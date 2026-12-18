@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Configuración y secretos
+.env
+.env.*
+!.env.example
+
+# Archivos temporales
+*.log
+
+
+
+# Ignorar un archivo específico
+data/contenido_web.xlsx
+iniciar_linux_mac.sh
+iniciar_windows.bat"
+
+# Ignorar toda una carpeta
+data/
+templates/
+
+# Ignorar todos los archivos Excel
+*.xlsx
+*.py
